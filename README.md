@@ -12,7 +12,7 @@
 
 * **Презентация проекта:** (https://drive.google.com/file/d/1ZDRv1Ud6fL9w8kDFcaK6wQ3oS1SIV3mr/view?usp=sharing)
 * **Видеообъяснение (20 минут):** (https://drive.google.com/drive/folders/1KuQysMwVvoj3JP5QxU_1ZsyEi5IPZDjD?usp=sharing)
-* **Репозиторий GitHub:** [Вставьте ссылку на репозиторий]
+* **Репозиторий GitHub:** (https://github.com/nurba-cyber/String-project.git)
 
 ##  Обзор проекта
 
